@@ -1,0 +1,7 @@
+{
+  "bot_token": "your-bot-token-here",
+  "channels": {
+    "channel-id-1": "webhook-url-1",
+    "channel-id-2": "webhook-url-2"
+  }
+}
